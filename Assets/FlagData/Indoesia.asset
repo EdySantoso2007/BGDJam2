@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8cd98b61d37e2f4cbfbd058b1d966ce, type: 3}
+  m_Name: Indoesia
+  m_EditorClassIdentifier: Assembly-CSharp::FlagData
+  countryName: Indonesia
+  flagSprite: {fileID: 687091694793124838, guid: 217a035c78fb4ce4ab30685678c660ea, type: 3}
+  region: Asia
